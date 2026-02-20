@@ -99,5 +99,12 @@ This project is a front-end simulation only and is not connected to any real ban
 
 ## 👩🏻‍💻 Developer
 
-Fatemeh Sooki  
-GitHub: https://github.com/FatemehSooki
+- Fatemeh Sooki
+- Role - Frontend
+
+- Created - 2026-02-21
+
+- Project Master: [Parsa Ghorbanian](https://www.instagram.com/parsa_ghorbanian_web?igsh=MXQydDAxMW05ZjgyYg==)
+
+
+- How to reach me : with my [instagram](https://www.instagram.com/fatemeh_sooki?igsh=MXM4ZHBrNW55bmF0cQ==) and [linkedin](https://www.linkedin.com/in/fatemeh-sooki-197060396?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
