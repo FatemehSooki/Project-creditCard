@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+body {
+ height: 100vh;
+ overflow-x: hidden;
+ font-family: fatemeh;
+ direction: rtl;
+}
+
+.row {
+ width: 100%;
+ display: flex;
+
+}
+
+@font-face {
+ font-family: fatemeh;
+ src: url(font/Amiri-Regular.ttf);
+}
+
+.inputs {
+ direction: ltr !important;
+}
+
+.cvv {
+ direction: ltr !important;
+}
+
+.show {
+ direction: ltr !important;
+}
+
+.show2 {
+ direction: ltr !important;
+}
+
+@keyframes morph {
+ 0% {
+  border-radius: 40% 60% 55% 45% / 60% 40% 60% 40%;
+ }
+
+ 50% {
+  border-radius: 60% 40% 45% 55% / 40% 60% 40% 60%;
+ }
+
+ 100% {
+  border-radius: 40% 60% 55% 45% / 60% 40% 60% 40%;
+ }
+}
+
+@keyframes morph2 {
+ 0% {
+  border-radius: 60% 40% 50% 50% / 50% 60% 40% 50%;
+ }
+
+ 50% {
+  border-radius: 40% 60% 60% 40% / 60% 40% 50% 50%;
+ }
+
+ 100% {
+  border-radius: 60% 40% 50% 50% / 50% 60% 40% 50%;
+ }
+}
+
+@keyframes spin-slow {
+ from {
+  transform: rotate(0deg);
+ }
+
+ to {
+  transform: rotate(360deg);
+ }
+}
+
+.animate-morph {
+ animation: morph 6s ease-in-out infinite;
+}
+
+.animate-morph2 {
+ animation: morph2 8s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+ animation: spin-slow 20s linear infinite;
+}
